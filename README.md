@@ -17,8 +17,8 @@ A simple Python CLI toolkit that integrates **Ping, Traceroute, and Nslookup** t
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/network-diag-tool.git
-   cd network-diag-tool
+   git clone https://github.com/your-username/nettool.git
+   cd nettool
    ```
 
 2. (Optional) Create and activate a virtual environment:
